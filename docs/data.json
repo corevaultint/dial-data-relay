@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 05:48 ET",
+ "generated": "2026-12-08 02:17 ET",
  "dials": {
   "session": {
    "score": -13.1,
@@ -47,12 +47,12 @@
    }
   },
   "mood": {
-   "score": 64.7,
+   "score": 54.6,
    "parts": [
     {
      "label": "Fear & Greed",
-     "score": -5.8,
-     "as_of": "2026-12-04",
+     "score": -36.1,
+     "as_of": "2026-12-08",
      "stale": false
     },
     {
@@ -437,6 +437,13 @@
    "time_et": "0548",
    "session": "-13.1",
    "mood": "64.7",
+   "tape": "0.3"
+  },
+  {
+   "date": "2026-12-08",
+   "time_et": "0217",
+   "session": "-13.1",
+   "mood": "54.6",
    "tape": "0.3"
   }
  ]
