@@ -56,3 +56,6 @@ timestamp,source,error
 2026-12-11T01:48:13-05:00,stooq:quotes,"both hosts refused (datacenter-IP block, known-fragile)"
 2026-12-11T01:48:13-05:00,alphavantage:spy,{'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en
 2026-12-11T01:48:13-05:00,alphavantage:macro,{'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en
+2026-12-11T06:03:54-05:00,stooq:quotes,"both hosts refused (datacenter-IP block, known-fragile)"
+2026-12-11T06:03:54-05:00,alphavantage:spy,{'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en
+2026-12-11T06:03:54-05:00,alphavantage:macro,{'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en
