@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15 04:55 ET",
+ "generated": "2026-12-15 10:36 ET",
  "dials": {
   "session": {
-   "score": -13.1,
+   "score": 9.4,
    "parts": [
     {
      "label": "Overnight gap",
-     "score": null,
-     "as_of": null,
-     "stale": true
+     "score": 0.39,
+     "as_of": "2026-12-15",
+     "stale": false
     },
     {
      "label": "Prior close location",
@@ -99,9 +99,7 @@
    ]
   }
  },
- "notes": [
-  "no 9:45 quote; gap shown is from 2026-10-05"
- ],
+ "notes": [],
  "history": [
   {
    "date": "2026-08-20",
@@ -485,6 +483,13 @@
    "date": "2026-12-15",
    "time_et": "0455",
    "session": "-13.1",
+   "mood": "49.3",
+   "tape": "0.3"
+  },
+  {
+   "date": "2026-12-15",
+   "time_et": "1036",
+   "session": "9.4",
    "mood": "49.3",
    "tape": "0.3"
   }
