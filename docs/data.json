@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15 10:36 ET",
+ "generated": "2026-12-16 00:49 ET",
  "dials": {
   "session": {
-   "score": 9.4,
+   "score": -13.1,
    "parts": [
     {
      "label": "Overnight gap",
-     "score": 0.39,
-     "as_of": "2026-12-15",
-     "stale": false
+     "score": null,
+     "as_of": null,
+     "stale": true
     },
     {
      "label": "Prior close location",
@@ -47,12 +47,12 @@
    }
   },
   "mood": {
-   "score": 49.3,
+   "score": 48.0,
    "parts": [
     {
      "label": "Fear & Greed",
-     "score": -52.1,
-     "as_of": "2026-12-15",
+     "score": -55.9,
+     "as_of": "2026-12-16",
      "stale": false
     },
     {
@@ -99,7 +99,9 @@
    ]
   }
  },
- "notes": [],
+ "notes": [
+  "no 9:45 quote; gap shown is from 2026-10-05"
+ ],
  "history": [
   {
    "date": "2026-08-20",
@@ -491,6 +493,13 @@
    "time_et": "1036",
    "session": "9.4",
    "mood": "49.3",
+   "tape": "0.3"
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "0049",
+   "session": "-13.1",
+   "mood": "48.0",
    "tape": "0.3"
   }
  ]
